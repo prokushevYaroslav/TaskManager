@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\ProkushevTasks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{379918EB-E60B-4464-AABC-20D9557AD510}|ProkushevServices\\ProkushevServices.csproj|c:\\users\\admin\\desktop\\prokushevtasks\\prokushevservices\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{379918EB-E60B-4464-AABC-20D9557AD510}|ProkushevServices\\ProkushevServices.csproj|solutionrelative:prokushevservices\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\ProkushevTasks\\ProkushevServices\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "ProkushevServices\\ClassDiagram1.cd",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\ProkushevTasks\\ProkushevServices\\ClassDiagram1.cd",
+              "RelativeToolTip": "ProkushevServices\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-06-24T15:59:56.294Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

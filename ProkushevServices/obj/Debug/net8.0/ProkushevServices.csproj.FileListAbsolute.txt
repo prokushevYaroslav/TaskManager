@@ -1,0 +1,11 @@
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\bin\Debug\net8.0\ProkushevServices.deps.json
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\bin\Debug\net8.0\ProkushevServices.dll
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\bin\Debug\net8.0\ProkushevServices.pdb
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\obj\Debug\net8.0\ProkushevServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\obj\Debug\net8.0\ProkushevServices.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\obj\Debug\net8.0\ProkushevServices.AssemblyInfo.cs
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\obj\Debug\net8.0\ProkushevServices.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\obj\Debug\net8.0\ProkushevServices.dll
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\obj\Debug\net8.0\refint\ProkushevServices.dll
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\obj\Debug\net8.0\ProkushevServices.pdb
+C:\Users\admin\Desktop\ProkushevTasks\ProkushevServices\obj\Debug\net8.0\ref\ProkushevServices.dll
